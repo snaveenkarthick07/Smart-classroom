@@ -1,0 +1,66 @@
+// Welcome Message
+function showMessage() {
+    alert("Welcome to Smart Classroom & Timetable Scheduler!");
+}
+
+// Page Loaded
+window.onload = function () {
+    console.log("Project Loaded Successfully");
+};
+
+// Timetable Data
+const timetable = [
+    { day: "Monday", subject: "Java", room: "A101" },
+    { day: "Tuesday", subject: "Python", room: "B202" },
+    { day: "Wednesday", subject: "DBMS", room: "C103" },
+    { day: "Thursday", subject: "AI", room: "D104" },
+    { day: "Friday", subject: "Web Technology", room: "E105" }
+];
+
+// Display Timetable in Console
+function viewTimetable() {
+    timetable.forEach(function (item) {
+        console.log(
+            item.day +
+            " - " +
+            item.subject +
+            " - Room " +
+            item.room
+        );
+    });
+}
+
+// Search Classroom
+function searchRoom() {
+    let room = prompt("Enter Classroom Number:");
+    if (room) {
+        alert("Searching for Room: " + room);
+    }
+}
+
+// Faculty Information
+function facultyInfo() {
+    let faculty = ["John", "Priya", "Kumar", "Anitha"];
+    alert("Faculty: " + faculty.join(", "));
+}
+
+// Student Login
+function login() {
+    let user = prompt("Enter Username");
+    if (user !== "") {
+        alert("Welcome " + user);
+    }
+}
+
+// Contact Message
+function contact() {
+    alert("Email: smartclassroom@gmail.com");
+}
+
+// Button Click Counter
+let count = 0;
+
+function clickCount() {
+    count++;
+    console.log("Button clicked " + count + " times");
+}
